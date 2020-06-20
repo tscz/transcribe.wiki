@@ -1,1 +1,1 @@
-![](https://github.com/tscz/transcribe/blob/master/doc/diagrams/out/state/Application%20State%20Overview.svg)
+![](https://github.com/tscz/transcribe/blob/master/doc/diagrams/out/state.wsd.svg)
