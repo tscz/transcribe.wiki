@@ -1,1 +1,1 @@
-![](https://github.com/tscz/transcribe/blob/master/doc/diagrams/out/build/Application%20build.svg)
+![](https://github.com/tscz/transcribe/blob/master/doc/diagrams/out/build.wsd.svg)
